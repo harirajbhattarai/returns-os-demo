@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Returns OS Demo</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./interface.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body data-tone="rust">
+  <main>
+    <header>
+      <h1>Returns OS</h1>
+      <p>Move fictional returns from intake through warehouse inspection and disposition.</p>
+    </header>
+    <section id="metrics" aria-label="Summary"></section>
+    <div class="workspace">
+      <section class="panel" aria-labelledby="workspace-title">
+        <h2 id="workspace-title">Returns queue</h2>
+        <div id="toolbar"></div>
+        <div id="results"></div>
+        <p id="notice" role="status"></p>
+      </section>
+      <section id="detail" class="panel" aria-label="Selected item"></section>
+    </div>
+  </main>
+</body>
+</html>
